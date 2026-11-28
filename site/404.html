@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Page Not Found — Archival &amp; Quill Studio</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0e1c38; --navy-deep:#081226; --gold:#c19a54; --gold-light:#e3c98f;
+    --cream:#faf6ed; --serif:"Cormorant Garamond",Georgia,serif; --sans:"Jost",Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; min-height:100vh; display:grid; place-items:center; padding:2rem;
+    background:radial-gradient(circle at 70% 20%, #16294a 0%, var(--navy) 45%, var(--navy-deep) 100%);
+    color:var(--cream); font-family:var(--sans); text-align:center;
+  }
+  .box{max-width:34rem}
+  img{width:64px; height:64px; border-radius:50%; margin-bottom:1.75rem; opacity:.95}
+  .eyebrow{
+    font-size:.72rem; letter-spacing:.32em; text-transform:uppercase;
+    color:var(--gold-light); margin:0 0 1rem;
+  }
+  h1{
+    font-family:var(--serif); font-weight:300; font-size:clamp(2.4rem,7vw,4rem);
+    line-height:1.05; margin:0 0 1rem;
+  }
+  h1 em{font-style:italic; color:var(--gold-light)}
+  p{font-weight:300; line-height:1.8; color:rgba(250,246,237,.72); margin:0 auto 2.25rem; max-width:26rem}
+  .btn{
+    display:inline-block; padding:.95rem 2.1rem; border:1px solid var(--gold);
+    color:var(--gold-light); text-decoration:none; font-size:.78rem; font-weight:500;
+    letter-spacing:.2em; text-transform:uppercase; transition:background .35s, color .35s;
+  }
+  .btn:hover,.btn:focus-visible{background:var(--gold); color:var(--navy-deep); outline:none}
+</style>
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+</head>
+<body>
+  <div class="box">
+    <img src="assets/logo.png" alt="Archival &amp; Quill Studio">
+    <p class="eyebrow">Error 404</p>
+    <h1>This page went <em>to press</em> without us.</h1>
+    <p>The page you're looking for doesn't exist — but the good stuff is still on the main floor. Head back and browse the collections.</p>
+    <a class="btn" href="/">Return to the studio</a>
+  </div>
+</body>
+</html>
